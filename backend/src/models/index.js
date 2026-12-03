@@ -1,9 +1,9 @@
 const sequelize = require('../config/db');
 
-const User = require('./User')(sequelize);
-const Category = require('./Category')(sequelize);
-const Transaction = require('./Transaction')(sequelize);
-const Budget = require('./Budget')(sequelize);
+const User = require('./user')(sequelize);
+const Category = require('./category')(sequelize);
+const Transaction = require('./transaction')(sequelize);
+const Budget = require('./budget')(sequelize);
 
 // Usuario -> Categorías
 User.hasMany(Category, { foreignKey: 'userId', onDelete: 'CASCADE' });
