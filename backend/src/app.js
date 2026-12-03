@@ -5,7 +5,8 @@ const swaggerSpec = require('./config/swagger');
 const { notFound, errorHandler } = require('./middlewares/errorHandler');
 
 const app = express();
-app.use(cors());
+const origenesPermitidos = [process.env.FRONTEND_URL, 'http://localhost:5173'].filter(Boolean);
+app.use(cors({ origin: origenesPermitidos }));
 app.use(express.json());
 
 app.get('/api/health', (req, res) => res.json({ status: 'ok' }));
