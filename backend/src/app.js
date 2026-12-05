@@ -5,7 +5,11 @@ const swaggerSpec = require('./config/swagger');
 const { notFound, errorHandler } = require('./middlewares/errorHandler');
 
 const app = express();
-const origenesPermitidos = [process.env.FRONTEND_URL, 'http://localhost:5173'].filter(Boolean);
+const origenesPermitidos = (process.env.FRONTEND_URL || '')
+  .split(',')
+  .map((o) => o.trim())
+  .filter(Boolean)
+  .concat('http://localhost:5173');
 app.use(cors({ origin: origenesPermitidos }));
 app.use(express.json());
 
