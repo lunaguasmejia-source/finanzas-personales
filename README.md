@@ -18,9 +18,9 @@ Aplicación web para administrar **ingresos, gastos, categorías y presupuestos 
 
 | Servicio | URL |
 |---|---|
-| 🖥️ Frontend (Vercel) | https://TU-APP.vercel.app |
-| 🛠️ Backend (Render) | https://TU-SERVICIO.onrender.com |
-| 📖 Documentación de la API (Swagger) | https://TU-SERVICIO.onrender.com/api/docs |
+| 🖥️ Frontend (Vercel) | https://finanzas-personales-mauve-kappa.vercel.app/ |
+| 🛠️ Backend (Render) | https://finanzas-personales-7bqa.onrender.com |
+| 📖 Documentación de la API (Swagger) | https://finanzas-personales-7bqa.onrender.com/api/docs |
 
 > ⏳ El backend está en el plan gratuito de Render: si lleva un rato sin uso, la primera petición puede tardar cerca de un minuto en responder.
 
