@@ -39,7 +39,7 @@ export default function RegisterPage() {
   };
 
   return (
-    <Container maxWidth="xs" sx={{ mt: 6, mb: 4 }}>
+    <Container component="main" maxWidth="xs" sx={{ mt: 8 }}>
       <Paper sx={{ p: 3 }}>
         <Typography variant="h5" gutterBottom>
           Crear cuenta

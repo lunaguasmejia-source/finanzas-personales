@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/((?!sw\\.js|manifest\\.json|robots\\.txt|icons/).*)", "destination": "/index.html" }]
+}

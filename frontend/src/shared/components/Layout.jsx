@@ -36,7 +36,7 @@ export default function Layout() {
             Salir
           </Button>
         </Toolbar>
-        <Box sx={{ display: 'flex', overflowX: 'auto', px: 1 }}>
+        <Box component="nav" aria-label="Navegación principal" sx={{ display: 'flex', overflowX: 'auto', px: 1 }}>
           {links.map((l) => (
             <Button key={l.to} color="inherit" component={RouterLink} to={l.to}>
               {l.label}
@@ -45,7 +45,7 @@ export default function Layout() {
         </Box>
       </AppBar>
 
-      <Container sx={{ mt: 3, mb: 4 }}>
+      <Container component="main" sx={{ mt: 3, mb: 4 }}>
         <Outlet />
       </Container>
     </>
