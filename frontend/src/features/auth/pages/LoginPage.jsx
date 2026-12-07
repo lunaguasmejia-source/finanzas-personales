@@ -30,7 +30,7 @@ export default function LoginPage() {
   };
 
   return (
-    <Container maxWidth="xs" sx={{ mt: 8 }}>
+    <Container component="main" maxWidth="xs" sx={{ mt: 8 }}>
       <Paper sx={{ p: 3 }}>
         <Typography variant="h5" gutterBottom>
           Iniciar sesión
